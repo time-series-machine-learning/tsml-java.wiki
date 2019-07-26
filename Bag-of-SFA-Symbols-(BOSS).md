@@ -3,8 +3,8 @@
 [1]
 [2]
 
-<img src="images/Italy0Hist" width="600"/>
-<img src="images/Italy0Words" width="600"/>
+<img src=".images/Italy0Hist" width="600"/>
+<img src=".images/Italy0Words" width="600"/>
 
 ### RBOSS
 
