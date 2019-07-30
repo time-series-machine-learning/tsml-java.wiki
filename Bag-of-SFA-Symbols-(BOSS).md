@@ -1,5 +1,3 @@
-# Bag-of-SFA-Symbols
-
 ## BOSS
 
 The Bag-of-SFA-Symbols (BOSS) [1] classifier is a dictionary based classifier using the bag-of-words model. In a survey of Time Series Classification (TSC) algorithms [2] BOSS was found to be the best performing dictionary based algorithm at the time, and the 3rd best of all algorithms tested.
@@ -10,8 +8,8 @@ A Discrete Fourier Transform (DFT) is applied to each window, from this *l* lett
 From these histograms a 1-Nearest Neighbour classifier using a bespoke BOSS distance is used for classification.
 All individual BOSS classifiers with a training accuracy within 92% of the best performing classifier found through a grid-search of the parameter range are kept for the ensemble.
 
-<img src="wiki-images/BOSS/Italy0Words.png" width="450"/>
-<img src="wiki-images/BOSS/Italy0Hist.png" width="450"/>
+<img src="wiki-images/BOSS/Italy0Words.png" width="500"/>
+<img src="wiki-images/BOSS/Italy0Hist.png" width="500"/>
 
 ## RBOSS
 
